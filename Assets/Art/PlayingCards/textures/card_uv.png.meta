@@ -1,0 +1,1685 @@
+fileFormatVersion: 2
+guid: 064eaee10c5c986408cd96aea3f076f1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7515380001815848194
+    second: card_uv_0
+  - first:
+      213: 4556853441519898610
+    second: card_uv_1
+  - first:
+      213: 5592835167790337423
+    second: card_uv_2
+  - first:
+      213: -4996604941514296151
+    second: card_uv_3
+  - first:
+      213: 7339889360437989772
+    second: card_uv_4
+  - first:
+      213: -9208120591492540006
+    second: card_uv_5
+  - first:
+      213: -7358675966073351759
+    second: card_uv_6
+  - first:
+      213: 884047860320993379
+    second: card_uv_7
+  - first:
+      213: 5055547720904614545
+    second: card_uv_8
+  - first:
+      213: 7291952427627282314
+    second: card_uv_9
+  - first:
+      213: -9076009301681539055
+    second: card_uv_10
+  - first:
+      213: 2205290691614829567
+    second: card_uv_11
+  - first:
+      213: 3417431412171346141
+    second: card_uv_12
+  - first:
+      213: 9170404305680737381
+    second: card_uv_13
+  - first:
+      213: -2057362699426002227
+    second: card_uv_14
+  - first:
+      213: -4404011860358002873
+    second: card_uv_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: card-spades-2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205ee402b4efb4860800000000000000
+      internalID: 7515380001815848194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff4f43df023d3f30800000000000000
+      internalID: 4556853441519898610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d8477f3fdbd9d40800000000000000
+      internalID: 5592835167790337423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a43412674e78aab0800000000000000
+      internalID: -4996604941514296151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8153932c768cd560800000000000000
+      internalID: 7339889360437989772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a999027db1f263080800000000000000
+      internalID: -9208120591492540006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b15ef0623bb0e990800000000000000
+      internalID: -7358675966073351759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-9
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36080e658d4c44c00800000000000000
+      internalID: 884047860320993379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1922e81edd9e82640800000000000000
+      internalID: 5055547720904614545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-11
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f75c73918323560800000000000000
+      internalID: 7291952427627282314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118712b70a98b0280800000000000000
+      internalID: -9076009301681539055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb6d2c2334ca9e10800000000000000
+      internalID: 2205290691614829567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-spades-14
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 745
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd01cb653c72d6f20800000000000000
+      internalID: 3417431412171346141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca03967687c273e0800000000000000
+      internalID: -2057362699426002227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74701c4eb8ec1e2c0800000000000000
+      internalID: -4404011860358002873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 300d7eb6a51c4f4419132715c3c145ad
+      internalID: -1394712044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55113ec10a217024585fd4123857be17
+      internalID: -2064593701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca98c5b2a8d5db24fa83065f8225e0c1
+      internalID: -1015998091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7906818d28509741934b08ccc79f9b0
+      internalID: -103406275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71eba9f96b2ccb147a832955e7f5970c
+      internalID: -1530304584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-9
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0478e4b36f3c124dabbfe8257f8da55
+      internalID: 80222259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae4c539c3701154f8d80f20c7d95d1c
+      internalID: -1880331511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-11
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb57b3025e153464aa8cb6a1c77735d9
+      internalID: 1642391317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ae8eee47f68134ba292025044c96e6
+      internalID: -1412668774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dee93ebaf1564bc41a6676897b1f0973
+      internalID: -1216522748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-hearts-14
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 652
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b60ce21b622684f8bba610a0d6f7dc
+      internalID: -727768590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5abe469a1771a4c8afb75b612684ad
+      internalID: 1305191073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03831fc3acad8c9459d43c774cd89500
+      internalID: -699737345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e80064d3089f7247beb6023d41058cb
+      internalID: 1855377319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b874825b6c89c62459627817e9d2ad7e
+      internalID: 1466156222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dda5246a12bce945b789b6a9f1ac5ca
+      internalID: 420762903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e423053ad0fc1418fa22b6a4d756aa
+      internalID: 1719700997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b258fc02206edf14fb15ad00cf8a9086
+      internalID: 1915150722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-9
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5668dcc8672179f46aa00006fccc006b
+      internalID: -1240814554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ae75cd7b24259488aefe3220a1bfab
+      internalID: -476840054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-11
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9946eb3064fc394ebc763a47523e2d8
+      internalID: 17796211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf341c8020a1aec4aac3a589a77830d1
+      internalID: 137516118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 560
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 653d35b48ecbeb240b58a5366502ea42
+      internalID: 611864416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-clubs-14
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 559
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fccd5075a048344a7a43e62dd79375
+      internalID: 492437700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 743a97fdbc709f14aa20a6917ec4481b
+      internalID: -274824427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa56e2a375f679c42bb7cef04d59d4cb
+      internalID: 1483673546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85364a5a7ab8a9d418097b2f6ba6e777
+      internalID: 1942655644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-5
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2eaa9919f29894ba1ae0d7c2fe4fc0
+      internalID: -1899973440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d95b98ae14e514b917f45e0cfe437e
+      internalID: 953436403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-7
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89b28a5afc80eda49826f37a5cc80aa6
+      internalID: -787296289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-8
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7eec7d67ebb6a4b8d259ff2b8fa0c4
+      internalID: 1574102510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-9
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5445990b8da5a1844b40ef00cb3540f2
+      internalID: 613883713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-10
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fa4671c2097aca48ba1f32e0ac5f050
+      internalID: 1144709828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-11
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ef7fcd080f57b40abfa13723db348e
+      internalID: -1821930451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61711f11f2adff448b735ac860ad0ae1
+      internalID: 562192903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-13
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab778830ad8b1c4287efdb5df019c5f
+      internalID: 1427822896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-diamonds-14
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 466
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecb9ca292f9504479374b7577863cc3
+      internalID: -1603418803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card-back
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 69
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61de54d0bbf42d14883ef119d5c1bd38
+      internalID: -351383928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-hearts-mini
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 894
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5586e7930b2a9794298fbe6597784f70
+      internalID: -1364523766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-diamonds-mini
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 894
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e271cd6419babb4c8e4dc531b730130
+      internalID: 831253160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-clubs-mini
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 904
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36835011676e9b409121a5187e0f245
+      internalID: 921680778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-spades-mini
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 904
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa049f6d94ff7524884d3496af74810a
+      internalID: -227512488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-spades
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 878
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd952bcadd44cf4f9a2c8f9ea20a8d5
+      internalID: -121520824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-hearts
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 878
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1090248682b94684c95b9e6ba0e4e883
+      internalID: -403467053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-clubs
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 878
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0fe4bdee9dde84792cb6f64e7e81ee
+      internalID: -206170033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-diamonds
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 878
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ddb22345315c0488fac347c9967f7a
+      internalID: -1078123182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-diamonds-inverted
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 864
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db3de327e6388c42849b02caf3ae365
+      internalID: -2010472811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-clubs-inverted
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 864
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ab3c943a083ef46a0786dc23a0a003
+      internalID: -151329544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-hearts-inverted
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 864
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d2822506c8420b44af82f52ce9fefe4
+      internalID: -498928266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: icon-spades-inverted
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 864
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056abea7ec47df04eb5581305f587532
+      internalID: 960105069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0db0ae83abdbc8f42b2d05595e6df6bd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":13.0,"y":13.0},"gridSpriteOffset":{"x":176.0,"y":147.0},"gridSpritePadding":{"x":1023.0,"y":1024.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      card-back: -351383928
+      card-clubs-10: -476840054
+      card-clubs-11: 17796211
+      card-clubs-12: 137516118
+      card-clubs-13: 611864416
+      card-clubs-14: 492437700
+      card-clubs-2: 1305191073
+      card-clubs-3: -699737345
+      card-clubs-4: 1855377319
+      card-clubs-5: 1466156222
+      card-clubs-6: 420762903
+      card-clubs-7: 1719700997
+      card-clubs-8: 1915150722
+      card-clubs-9: -1240814554
+      card-diamonds-10: 1144709828
+      card-diamonds-11: -1821930451
+      card-diamonds-12: 562192903
+      card-diamonds-13: 1427822896
+      card-diamonds-14: -1603418803
+      card-diamonds-2: -274824427
+      card-diamonds-3: 1483673546
+      card-diamonds-4: 1942655644
+      card-diamonds-5: -1899973440
+      card-diamonds-6: 953436403
+      card-diamonds-7: -787296289
+      card-diamonds-8: 1574102510
+      card-diamonds-9: 613883713
+      card-hearts-10: -1880331511
+      card-hearts-11: 1642391317
+      card-hearts-12: -1412668774
+      card-hearts-13: -1216522748
+      card-hearts-14: -727768590
+      card-hearts-2: -2057362699426002227
+      card-hearts-3: -4404011860358002873
+      card-hearts-4: -1394712044
+      card-hearts-5: -2064593701
+      card-hearts-6: -1015998091
+      card-hearts-7: -103406275
+      card-hearts-8: -1530304584
+      card-hearts-9: 80222259
+      card-spades-10: 5055547720904614545
+      card-spades-11: 7291952427627282314
+      card-spades-12: -9076009301681539055
+      card-spades-13: 2205290691614829567
+      card-spades-14: 3417431412171346141
+      card-spades-2: 7515380001815848194
+      card-spades-3: 4556853441519898610
+      card-spades-4: 5592835167790337423
+      card-spades-5: -4996604941514296151
+      card-spades-6: 7339889360437989772
+      card-spades-7: -9208120591492540006
+      card-spades-8: -7358675966073351759
+      card-spades-9: 884047860320993379
+      card_uv_13: 9170404305680737381
+      card_uv_27: 1710586627
+      card_uv_41: -760556141
+      card_uv_55: -163495941
+      card_uv_56: -650029008
+      card_uv_57: -1039650322
+      card_uv_58: 687058606
+      card_uv_59: -795891369
+      icon-clubs: -206170033
+      icon-clubs-inverted: -151329544
+      icon-clubs-mini: 921680778
+      icon-diamonds: -1078123182
+      icon-diamonds-inverted: -2010472811
+      icon-diamonds-mini: 831253160
+      icon-hearts: -403467053
+      icon-hearts-inverted: -498928266
+      icon-hearts-mini: -1364523766
+      icon-spades: -121520824
+      icon-spades-inverted: 960105069
+      icon-spades-mini: -227512488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
